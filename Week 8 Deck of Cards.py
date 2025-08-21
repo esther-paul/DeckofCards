@@ -1,6 +1,7 @@
 # Esther Paul
 # CIS261 DeckofCards
 # August 21, 2025
+
 import random
 class Card:
     def __init__(self,rank, suit):
@@ -9,7 +10,6 @@ class Card:
 
     def __str__(self):
         return f"{self.rank} of {self.suit}"
-
 
 class Deck:
     def __init__(self):
